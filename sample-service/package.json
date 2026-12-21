@@ -1,0 +1,1 @@
+{"dependencies":{"express":"4.16.0","lodash":"4.17.20"},"description":"Deliberately imperfect demo service watched by NightCrew.","license":"MIT","name":"sample-service","scripts":{"demo:local":"node src/index.js","test":"node --test test/"},"type":"module","version":"1.0.0"}

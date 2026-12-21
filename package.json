@@ -1,0 +1,21 @@
+{
+  "dependencies": {
+    "@future-agi/omega-core": "^1.4.2",
+    "@future-agi/omega-memory": "^1.4.2",
+    "@future-agi/omega-sdk": "^1.4.2"
+  },
+  "description": "NightCrew: unattended night-shift crew that watches a Node repo for stale/vulnerable deps and Sonar-style tech debt, fixes what it safely can, gates on tests, and leaves a morning report.",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "license": "MIT",
+  "name": "nightcrew",
+  "scripts": {
+    "night": "node src/launcher.mjs",
+    "pass": "node src/pass.mjs",
+    "reset-target": "node src/reset-target.mjs",
+    "test": "node --test test/lib.test.mjs"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}
